@@ -1,0 +1,905 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+
+
+/* navbar */
+
+.nav-table{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    height: 50px;
+    background-color: greenyellow;
+    gap: 10px;
+    margin-left: 50px;
+    align-items: center;
+    border-radius: 5px 30px 20px 30px;
+    margin-top: 10px;
+    color: #fff;
+    font-weight: 600;
+}
+.nav-table i{
+    color: red;
+}
+.nav-table .address{
+    padding-left: 30px;
+}
+.nav-table .policy{
+    padding-right: 20px;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 30px;
+    position:sticky;
+    top: 0;
+    z-index: 2;
+    background-color: #fff;
+    height: 70px;
+}
+nav h1{
+    color: yellowgreen;
+    font-size: 30px;
+}
+.nav-links ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+
+}
+.nav-links ul a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    padding: 5px;
+}
+.nav-links ul a:hover{
+    color: yellowgreen;
+    text-decoration: underline;
+}
+
+
+.nav-icon{
+    font-size: 25px;
+    margin-right: 40px;
+    color: rgb(128, 186, 11);
+}
+
+/* main page */
+
+
+.main{
+    background-image: url(images/hero-img.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+    width: 90%;
+    margin-left: 30px;
+}
+.main img{
+    max-width: 500px;
+}
+
+.content .h{
+    color: rgb(128, 186, 11);
+    margin-left: 30px;
+
+}
+.content h1{
+    font-size: 50px;
+}
+.btn{
+    display: flex;
+    justify-content: space-between;
+    width: 250px;
+    height: 40px;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 30px;
+    margin-left: 30px;
+}
+.btn div{
+    justify-content: flex-end;
+    background-color:rgb(128, 186, 11) ;
+    height: 30px;
+    border-radius: 30px;
+    padding-top: 5px;
+
+}
+
+/* main icons */
+
+.main-icon{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 100%; 
+    flex-wrap: wrap;
+    padding:70px 50px;
+    
+}
+
+.one{
+    width: 80px;
+    height: 60px;
+    background-color: rgb(248, 204, 6);
+    border-radius: 50%;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 30px;
+    margin-left: 70px;
+}
+.icon{
+    border: 2px solid transparent;
+    border-radius: 5px;
+    box-shadow: 5px;
+    margin: 10px;
+    width: 20%;
+    height: 250px;
+    padding: 20px;
+    background-color: rgb(245, 240, 240);
+}
+.icon h4,p{
+    padding-top: 20px;
+}
+
+/* organic food */
+
+.organic-food{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+}
+ .button button{
+    padding: 5px;
+    border: 2px solid transparent;
+    border-radius: 30px;
+    text-align: center;
+    font-size: 16px;
+    width: 150px;
+    margin-bottom: 5px;
+}
+.all{
+    background-color: rgb(248, 204, 6);
+    color: #fff;
+}
+
+/* gallery */
+
+
+.gallery{
+    display: flex;
+    justify-content: space-evenly;
+    column-gap: 5px;
+    margin: 30px;
+    flex-wrap: wrap;
+    min-width: 25%;
+    margin-top: 70px;
+}
+
+.gallery .card{
+    border: 2px solid rgb(128, 186, 11);
+    text-align: center;
+    border-radius: 5px ;
+    width: 20%;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+
+}
+.card .img{
+    background-position: center;
+    background-size:cover;
+    min-height: 250px;
+}
+.card .img-1{
+     background-image: url(images/fruite-item-1.jpg);
+}
+.card .img-2{
+     background-image: url(images/fruite-item-2.jpg);
+}
+.card .img-3{
+     background-image: url(images/fruite-item-3.jpg);
+}
+.card .img-4{
+     background-image: url(images/fruite-item-4.jpg);
+}
+.card .img-5{
+     background-image: url(images/fruite-item-5.jpg);
+}
+.card .img-6{
+     background-image: url(images/fruite-item-3.jpg);
+}
+.card .img-7{
+     background-image: url(images/fruite-item-6.jpg);
+}
+.card .img-8{
+     background-image: url(images/fruite-item-2.jpg);
+}
+
+.text{
+    padding: 10px;
+}
+.cart{
+    padding: 5px;
+    margin-left: 30px;
+    border-radius: 20px;
+    font-size: 16px;
+    color: rgb(128, 186, 11);
+    background-color: #fff;
+    border: 2px solid rgb(128, 186, 11);
+}
+.img .top{
+    font-size: 16px;
+    width: 80px;
+    border-radius: 15px;
+    padding: 3px;
+    margin: 5px;
+    background-color: rgb(248, 204, 6);
+    color: #fff;
+    border: transparent;
+    margin-left: -150px;
+}
+.card:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+    box-shadow: 30px;
+    
+}
+
+/* position */
+
+.posi{
+    display: flex;
+    justify-content: center;
+    height:fit-content;
+    column-gap: 5px;
+    margin: 100px 50px;
+
+}
+.box{
+    border: 3px solid rgb(128, 186, 11);
+    position: relative;
+    border-radius: 10px;
+}
+.box-1{
+     border: 3px solid grey;
+}
+.box-2{
+     border: 3px solid lightgreen;
+}
+.off{
+    text-align: center;
+    background-color: rgb(248, 204, 6);
+    width: 50%;
+    height: 100px;
+    position: absolute;
+    bottom: 50px;
+    left: 90px;
+    border-radius: 10px;
+}
+.off-1{
+    background-color: gray;
+}
+.off-2{
+    background-color: lightgreen;
+}
+
+.posi img{
+    height: 300px;
+    width: 100%;
+}
+.color{
+    height: 100px;
+    background-color: rgb(141, 206, 10);
+}
+.color-1{
+    background-color: rgb(6, 42, 42);
+}
+.color-2{
+    background-color: rgb(37, 218, 70);
+}
+.off p{
+    color: #fff;
+}
+
+/* fresh fruits */
+
+.fresh-head{
+    margin-left: 30px;
+}
+
+.arrow{
+   margin-right: 80px;
+    height: 20px;
+     text-align: end;
+}
+.arrow i{
+    height: 40px;
+    width: 100px;
+    font-size: 30px;
+    text-align: center;
+    padding: 5px;
+    background-color: #fff;
+    color: rgb(248, 204, 6);
+    border: 2px solid rgb(248, 204, 6);
+    border-radius: 20px;
+    margin-left: 5px;
+}
+.arrow i:hover{
+    color: #fff;
+    background-color: rgb(248, 204, 6);
+}
+.img .left{
+    margin-top: 10px;
+    margin-left: 100px;
+    width: 90px; 
+}
+.card .veg-1{
+    background-image: url(images/vegetable-item-1.jpg);
+}
+
+.card .veg-2{
+    background-image: url(images/vegetable-item-6.jpg);
+}
+.card .veg-3{
+    background-image: url(images/vegetable-item-4.jpg);
+}
+.card .veg-4{
+    background-image: url(images/vegetable-item-5.jpg);
+}
+
+
+
+
+/* fresh vegtables */
+
+.back{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(240, 177, 18);
+    padding: 20px;
+    margin-top: 40px;
+   
+
+}
+.back .part-1{
+    padding: 50px;
+    font-size: 30px;
+}
+
+.part-1 button{
+    background-color: transparent;
+    border:1px solid #fff;
+    width: 150px;
+    border-radius: 30px;
+    height: 50px;
+    font-size: 20px;
+}
+
+.back h1{
+    color: #fff;
+}
+
+.part-2{
+    position: relative;
+}
+.rup{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    border: 2px solid ;
+    border-radius: 70px;
+    width: 130px;
+    position: absolute;
+    right: 500px;
+    background-color: #fff;
+}
+.one-1{
+    font-size: 50px;
+    padding: 20px;
+}
+.amount{
+    font-size: medium;
+    padding-top: 15px;
+}
+
+/* best seller  */
+
+.center{
+    text-align: center;
+    color: rgb(141, 206, 10);
+    margin-top: 50px;
+    font-size: 50px;
+}
+.center-1{
+    text-align: center;
+    font-size: small;
+    margin-bottom:40px ;
+}
+.seller{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    row-gap: 20px;
+    margin-left: 20px;
+}
+.product{
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    padding: 3px;
+    border: 2px solid transparent;
+    background-color: aliceblue;
+    border-radius: 10px;
+    width: 30%;
+
+}
+.orange img{
+    width: 120px;
+    height: 200px;
+    border-radius: 150px;
+}
+.doller{
+    margin: 10px;
+    padding: 10px;
+    text-align: left;
+}
+.doller button{
+    margin-top: 10px;
+    margin-left: -10px;
+}
+.seller-1{
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    margin-left: 55px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    /* flex-wrap: wrap; */
+}
+
+.product-1{
+    height: 100%;
+    padding: 3px;
+    border-radius: 10px;
+    width: 33%;
+
+}
+.orange-1 img{
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+}
+.doller-1{
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+/* profile */
+.profile{
+    display: flex;
+    width: 80%;
+    justify-content: space-evenly;
+    background-color: aliceblue;
+    text-align: center;
+    margin: 70px;
+    margin-left: 130px;
+    flex-wrap: wrap;
+}
+.pro{
+    background-color: #fff;
+    gap: 10px;
+    border: 1px solid transparent;
+    margin: 20px;
+    width: 20%;
+    
+}
+.pro p,h3{
+    color: rgb(212, 212, 9);
+}
+.pro p{
+    font-size: 40px;
+}
+
+
+/* testimonial */
+.our-1{
+    text-align: center;
+}
+.testimonial{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+}
+.client{
+    width: 45%;
+    margin-top: 50px;
+    background-color: aliceblue;
+    border-radius: 20px;
+    padding: 10px;
+}
+.client-img{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 5px;
+}
+.client-content{
+    margin-left: -90px;
+    padding: 5px;
+}
+.quotes{
+    font-size: 40px;
+    margin-top: 50px;
+    margin-right: -100px;
+    color: rgb(240, 177, 18);
+}
+
+/* footer */
+
+footer{
+    background-color: grey;
+    padding-left: 20px;
+    width: 90wh;
+}
+    .foot-head{
+        display: flex;
+        justify-content: space-between;
+        color:rgb(168, 244, 16);
+        padding: 10px;
+    }
+    .foot-1{
+        font-size: 16px;
+        text-align: center;
+        margin-left: 40px;
+    }
+    .foot-3{
+        font-size: 26px;
+        color: red;
+        padding-right: 30px;
+    }
+    .foot-content{
+        display: flex;
+        justify-content: space-around;
+        padding: 5px;
+        
+    }
+    .why{
+        width: 20%;
+    }
+    .why h5{
+        color: #fff;
+        font-size: 16px;
+        padding-bottom: 14px;
+    }
+    .why li{
+        list-style: none;
+        padding: 5px;
+    }
+    .why button{
+        background-color: rgb(240, 177, 18) ;
+        color: aliceblue;
+        width: 100px;
+        border-radius: 20px;
+    } 
+
+    /* media */
+    @media (max-width:1012px){
+        .nav-table{
+            height: 75px;
+        }
+        .one{
+            margin-left: 30px;
+        }
+        .img .top{
+            display: none;
+        }
+        .top left{
+            display: none;
+        }
+        .orange-1 img{
+            width: 180px;
+        }
+                .quotes{
+              display: none;
+        }
+        .part-2 img{
+            max-width:500px ;
+        }
+    }
+
+    @media (max-width:860px){
+        .client{
+            width: 40%;
+        }
+        .client-content{
+            margin-left: -70px;
+        }
+        .nav-links ul a{
+            font-size: 16px;
+        }
+        .main img{
+        max-width: 400px;
+        }
+         .part-2 img{
+            padding-top: 50px;
+            width: 420px;
+        }
+        .orange-1 img{
+                height: 200px;
+                width: 160px;
+                border-radius: 15px;
+        }
+       
+       
+
+    }
+
+    @media (max-width:768px)
+     {
+        .nav-table{
+            display: none;
+        }
+        
+        nav{
+            flex-direction: column;
+            background-color: #fff;
+            height: 300px;
+            position: static;
+        }
+        .nav-links ul{
+            flex-direction: column;
+            gap: 10px;
+        }
+        .main{
+            flex-direction: column-reverse;
+            justify-content: center;
+            align-items: center;
+        }
+        .content{
+            width: 300px;
+        }
+        .img img{
+            width: 450px;
+            height: 300px;
+        }
+
+        .one{
+            width: 70px;
+            height: 40px;
+            padding-top: 5px;
+            font-size: 25px;
+            margin-left: 50px;
+        }
+        .icon{
+            width: 40%;
+            height: 220px;
+        }
+        .icon h4,p{
+            padding-top: 20px;
+        }
+
+        .organic-food{
+            margin: 10px;
+        }
+        .button button{
+            font-size: 10px;
+            width: 70px;
+        }
+/* organic food gallery  */
+
+
+        .gallery .card
+        {
+            width: 40%;
+        }
+        .img .top{
+                    display:inline-block;
+        }
+/* feauture product */
+        .posi{
+            flex-wrap: wrap;
+        }
+        .box{
+            margin-bottom: 10px;
+        }
+/* fresh eotic frutis */
+
+        .part-2 img{
+            padding-top: 50px;
+            width: 300px;
+        }
+
+        .top left{
+                    display: inline-block;
+        }
+
+        .back .part-1
+        {
+            padding: 20px;
+            font-size: 20px;
+        }
+
+       .rup{
+            position: absolute;
+             right: 100px;
+        }
+ /* best products */
+
+
+        .product{
+                height: 50%;
+                width: 45%;
+        }
+        .orange img{
+                height: 150px;
+        }
+       .orange-1 img{
+                width: 20px;
+       }
+     
+       .seller-1{
+                width: 100%;
+                flex-wrap: wrap;
+                margin-left: 0px;  
+       }
+       .product-1{
+                height: 100%;
+                width: 45%;
+
+       }
+        .orange-1 img{
+                height: 100px;
+                width: 200px;
+                border-radius: 15px;
+        }
+        .doller-1
+            {
+                margin-left: -130px;
+       }
+
+        .profile{
+                width: 90%;
+                margin: 10px;
+        }
+      .pro{
+                width: 20%;
+       }
+     .client-content{
+                margin-left: 0px;
+                padding: 5px;
+      }
+      .quotes{
+                display: none;
+       }
+
+       .foot-content
+            {      
+                    flex-wrap: wrap;        
+       }
+        .why{
+                    width: 40%;
+        }
+        .why h5{
+                    color: #fff;
+                    font-size: 16px;
+                    padding-bottom: 14px;
+         }
+         .why li{
+                    list-style: none;
+                    padding: 5px;
+        }
+        .why button{
+                    background-color: rgb(240, 177, 18) ;
+                    color: aliceblue;
+                    width: 100px;
+                    border-radius: 20px;
+       }
+
+    }
+
+    @media(max-width:556px){
+        .one{
+            
+            margin-left: 30px;
+        }
+         .gallery .card
+        {
+            width: 90%;
+        }
+
+        .back{
+            flex-direction: column-reverse;
+        }
+        .part-2 img{
+            padding-top: 50px;
+            width: 250px;
+        }
+
+         .rup{
+             display: none;
+        }
+         .seller-1{
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .profile{
+            width: 80%;
+            margin-left: 20px;
+        }
+        .pro{
+            width: 40%;
+        }
+        .foot-3{
+            display: none;
+        /* font-size: 16px;
+        padding-right: 0px; */
+    }
+      #foot{
+       width: 200px;
+    height: 40px;
+      }
+    }
+
+ 
+    @media (max-width:440px){
+        .content{
+            width: 200px;
+            margin-left: -150px;
+        }
+        .img img{
+            width: 250px;
+            height: 300px;
+        }
+        .seller{
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .product{
+            width: 80%;
+        }
+        .doller-1{
+            margin-left: -10px;
+        }
+        .testimonial{
+            flex-direction: column;
+        }
+        .client{
+            width: 70%;
+            margin-left: 10px;
+        }
+
+        #foot{
+       display: none;
+      }
+      .why img{
+        width: 80px;
+      }
+
+    }
+
+
+
+    
+
+   
