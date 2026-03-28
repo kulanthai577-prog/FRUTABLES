@@ -5,7 +5,10 @@
     margin: 0;
     box-sizing: border-box;
    font-family: "Poppins", sans-serif;
+
+  scroll-behavior: smooth;
 }
+
 
 
 /* navbar */
@@ -51,6 +54,16 @@ nav{
 nav h1{
     color: yellowgreen;
     font-size: 30px;
+}
+.nav-link {
+  text-decoration: none;
+  color: black;
+  padding: 5px 10px;
+}
+
+.nav-link.active {
+  color: green;
+  border-bottom: 2px solid green;
 }
 .nav-links ul{
     display: flex;
